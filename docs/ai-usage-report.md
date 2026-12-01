@@ -2,8 +2,7 @@
 
 | ID  | Tool (model)            | Date |Purpose                 | Files affected                                               | What you changed and how you verified it |
 |-----|-------------------------|------|------------------------|--------------------------------------------------------------|------------------------------------------|
-| C01 | vscode Copilot          |19 Nov| complex logic and shortcuts in html     | html\index.html, js\script.js      | complex logic helping where the copilot introduced me ways to implement my ideas (without asking) and sometimes i ignore it sometimes not, and in html very simple finishing touches (e.g. adding </section>)             |
-| C02 | ChatGPT (6-Luna)               |19 Nov| API helping     | js\script.js         | Helped me to get the code for the API linking in js |
+| C01 | ChatGPT-6.2 astra (Codex) | 30 Nov–1 Dec 2026 | Convert my portfolio to React, improve the design and features, prepare it for deployment, and help with documentation | `src/App.jsx`, `src/Sections.jsx`, `src/main.jsx`, `src/weather.js`, `public/css/styles.css`, `index.html`, `vite.config.js`, `package.json`, `package-lock.json`, deployment ZIP, `README.md`, AI declaration | In this conversation, i asked ChatGPT to convert my JavaScript portfolio to React. It sent me the React project as a ZIP, then gave me edits to copy for the welcome page, theme button, navigation, projects, skills, certificates, and contact links. I noticed the profile picture was too large and asked for a smaller version. When a certificate image failed to load, ChatGPT checked the path against the files on GitHub and found the image was missing. It also tested the revised layout at four screen widths, checked that the theme stayed after refreshing, built the deployment ZIP, and helped me write the README and this declaration. |
 
 
 ## Declaration, Abdulrahman Alawfi 202372070
