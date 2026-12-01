@@ -12,21 +12,16 @@ import {
 const lockedMessage = "There is something you haven't seen yet!";
 const unlockedMessage = "You have unlocked the secret message! by loading the weather and being in dark mode.";
 
+
 export default function App() {
   const [weatherDescription, setWeatherDescription] = useState("Press the button");
   const [secretMessage, setSecretMessage] = useState(lockedMessage);
   const weatherIsLoaded = useRef(false);
+  const [showWelcome, setShowWelcome] = useState(true);
 
-  useLayoutEffect(() => {
-    const date = new Date();
-    alert(
-      "Welcome to my portfolio! You are viewing this page on\n" +
-      date.getHours() + ":" + date.getMinutes() + ", on the " +
-      date.getDate() + "/" + (date.getMonth() + 1) + "/" + date.getFullYear() +
-      ".\nI hope you enjoy your visit!"
-    );
-    document.body.dataset.theme = localStorage.getItem("theme") || "light";
-  }, []);
+useLayoutEffect(() => {
+  document.body.dataset.theme = localStorage.getItem("theme") || "light";
+}, []);
 
   function showSecretElement() {
     const showMessage = weatherIsLoaded.current && document.body.dataset.theme === "dark";
@@ -59,6 +54,39 @@ export default function App() {
     }
   }
 
+
+  
+if (showWelcome) {
+  const visitTime = new Intl.DateTimeFormat("en", {
+    dateStyle: "long",
+    timeStyle: "short",
+  }).format(new Date());
+
+  return (
+    <div className="welcome-screen">
+      <div className="welcome-content">
+        <p className="welcome-intro">Welcome to my portfolio</p>
+
+        <h1>Abdulrahman Alawfi</h1>
+
+        <p className="welcome-description">
+          Computer science student at KFUPM. Explore my projects,
+          skills, and certificates.
+        </p>
+
+        <button
+          type="button"
+          className="welcome-enter"
+          onClick={() => setShowWelcome(false)}
+        >
+          Enter portfolio <span aria-hidden="true">→</span>
+        </button>
+
+        <p className="welcome-date">{visitTime}</p>
+      </div>
+    </div>
+  );
+}
   return (
     <>
       <section id="theme">
