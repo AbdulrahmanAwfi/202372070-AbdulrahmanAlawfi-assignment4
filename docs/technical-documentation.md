@@ -151,3 +151,7 @@ The build creates `dist/`, which contains the HTML, compiled JavaScript, stylesh
 | Certificate pictures | Open one certificate, press its picture, and then hide the preview. | The original opens in a new tab, and the other certificate keeps its own state. |
 | Mobile layout | View the page at a width of 390 pixels. | The cards use one column, the profile picture stays small, and the navigation wraps. |
 | Weather error handling | Open the portfolio, set the browser network to offline, and press Refresh Weather. | The weather section displays `Weather could not be loaded.` |
+
+## Presentation
+
+no ai were used in the making of the presentation
