@@ -335,3 +335,71 @@ h1, h2, h3 {
     border: 1px solid var(--line);
     color: var(--ink);
 }
+.certificate-preview {
+    display: block;
+    width: fit-content;
+    max-width: 100%;
+    margin: 16px auto 0;
+    border-radius: 8px;
+    cursor: zoom-in;
+}
+
+.certificate-preview .certificate-image {
+    margin: 0;
+}
+.card-details {
+    margin-top: 14px;
+    padding-top: 10px;
+    border-top: 1px solid var(--line);
+}
+
+.card-details p {
+    margin: 0;
+    color: #bec7ce;
+    font-size: 0.85rem;
+    line-height: 1.5;
+}
+
+.card-details p + p {
+    margin-top: 3px;
+}
+
+.card-details strong {
+    font-weight: 600;
+}
+
+body[data-theme="dark"] .card-details p {
+    color: #b2bbc2;
+}
+#navigation {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    width: fit-content;
+    max-width: 100%;
+    gap: 4px;
+}
+
+#navigation button {
+    padding-inline: 12px;
+}
+.profile-picture-link {
+    display: block;
+    width: fit-content;
+    border-radius: 16px;
+    cursor: zoom-in;
+}
+
+#contact #email a {
+    display: inline;
+    padding: 0;
+    background: transparent;
+    color: var(--accent);
+    font: inherit;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+}
+
+#contact #email a:hover {
+    color: var(--hover);
+}

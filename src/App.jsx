@@ -106,10 +106,14 @@ export default function App() {
           <button id="weatherBtn" onClick={loadWeather}>Refresh Weather</button>
         </div>
       </section>
+            <Contact />
+
       <section id="mdry">
-        <p id="mdryDescription">{secretMessage}</p>
+        <p id="mdryDescription" aria-live="polite">
+          {secretMessage}
+        </p>
       </section>
-      <Contact />
     </>
   );
 }
+
